@@ -12,7 +12,7 @@ INFO = {
     "state": "Andhra Pradesh",
     "pin": "535001",
     "email": "hotelkalinga.vzm@gmail.com",
-    "phone": "",  # e.g. "+91 98xxxxxxxx"
+    "phone": "+91 78010 64293",
     "hours": "Open every day, 6:00 AM to 11:00 PM",
     "updated": "5 December 2026",
 }
